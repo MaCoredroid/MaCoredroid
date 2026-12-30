@@ -1,12 +1,13 @@
 # Zhiyuan (Mark) Ma
 
-I work on LLM post-training and evaluation at **Scale AI**. My independent research asks how teacher choice changes what a model learns, and when faster decoding actually helps a coding agent.
+I work on LLM post-training and evaluation at **Scale AI**. My independent research covers teacher selection in distillation, closed-form weight editing and faster decoding for coding agents.
 
 [Research homepage](https://macoredroid.github.io/cv/) · [arXiv](https://arxiv.org/a/ma_z_5) · [ORCID](https://orcid.org/0009-0007-4759-2532) · [LinkedIn](https://www.linkedin.com/in/zhiyuanmatech/)
 
 ## Selected papers
 
-- **[Proximity over Strength](https://arxiv.org/abs/2611.38593)** · I swapped teachers in on-policy distillation experiments on code and math to test how much teacher strength predicts student gains.
+- **[Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models](https://arxiv.org/abs/2612.45750)** · I computed weight edits directly from model activations. Coding agents steered toward exploration changed 54% more lines per revision than agents steered toward local fixes, with no clear gain in program scores.
+- **[Disagreement and Transfer in On-Policy Distillation: Evidence from Code and Math](https://arxiv.org/abs/2611.38593)** · I used three checkpoints from a reinforcement learning run as teachers for the original 9B model. Each raised its FrontierCS score from 7.10 to over 12 in ten distillation updates. In both math comparisons, the less accurate teacher produced the more accurate student.
 - **[Build Once, Ask Many](https://labs.scale.com/papers/build-once-ask-many-how-a-small-model-beat-afrontier-model-at-1of-the-cost)** · With Sara Bolouki and Darsh Khandelwal at Scale Labs, I studied how preparing evidence once changes the cost and accuracy of repeated document queries.
 - **[LumoTree](https://arxiv.org/abs/2609.23900)** · I built a path-parallel verifier for recurrent hybrid models and measured decoding on one DGX Spark. [Related code](https://github.com/MaCoredroid/Lumo_FlyWheel) · [Tree scan](https://macoredroid.github.io/Lumo_FlyWheel/gdn-tree-scan.html)
 
